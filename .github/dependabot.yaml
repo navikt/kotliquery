@@ -10,6 +10,11 @@ updates:
     cooldown:
       default-days: 7
     open-pull-requests-limit: 10
+    groups:
+      kotlin-plugins:
+        patterns:
+          - "jvm"
+          - "plugin.serialization"
 
   - package-ecosystem: github-actions
     directory: "/"
@@ -21,3 +26,7 @@ updates:
     cooldown:
       default-days: 7
     open-pull-requests-limit: 10
+    groups:
+      codeql:
+        patterns:
+          - "github/codeql-action/*"
