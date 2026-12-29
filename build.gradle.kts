@@ -21,7 +21,7 @@ val slf4jApiVersion = "2.0.20"
 val hikariCpVersion = "7.1.0"
 val junit5Version = "6.1.3"
 val kotlinxCoroutinesVersion = "1.8.1"
-val h2DatabaseVersion = "2.5.252"
+val h2DatabaseVersion = "2.6.260"
 val logbackClassicVersion = "1.6.8"
 val kotlinxCoroutinesCoreVersion = "1.11.0"
 
